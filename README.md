@@ -1,8 +1,5 @@
 ## Hi there 👋
 
-
-- 🔭 I’m currently working on **[functionaly-tg-bot](https://github.com/touchfalls/functionaly-tg-bot)**
-
-- 🌱 I’m currently **TRYING** to learn python
-
-- 📫 How to reach me: **[telegram](https://t.me/zqape)**
+- 🔭 I’m building [telegram-photos-deleter](https://github.com/touchfalls/telegram-photos-deleter), a Go CLI for deleting old Telegram profile photos by date.
+- 🌱 I’m **TRYING** to learn Go.
+- 📫 You can reach me on my [website](https://curlz.xyz) or just [email me](mailto:ellahwood.portly854@aleeas.com)
